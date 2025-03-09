@@ -55,7 +55,26 @@ Example :: stores session IDs in URL
 * https://example.com/dashboard?sessionid=123456
   * If an attacker steals this URL, they can impersonate the user
 
+## 5. Security Misconfigurations
+* Exposing sensitive data due to misconfigured security settings
 
+Examples
+* Default configuration
+* API responses leaking sensitive details
+
+```
+{
+  "error": "Invalid login",
+  "debug_info": "Password does not match for user: admin"
+}
+```
+
+## 6. Sensitive Data Exposure
+* Storing credentials or personal data in plaintext
+
+```
+INSERT INTO users (username, password) VALUES ('admin', 'password123');
+```
 
 
 
