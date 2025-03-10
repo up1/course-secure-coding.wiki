@@ -24,6 +24,11 @@
 
 ## 3. Broken Object Property Level Authorization
 * Users modify restricted properties (e.g., role: 'admin')
+* Attackers can manipulate sensitive properties (like role, isAdmin, or accountStatus) by sending extra fields in their request payload. This often happens when devs blindly trust the client input.
+
+* Working with
+  * role-based authorization logic
+  * input validation
 
 ## 4. Unrestricted Resource Consumption
 * Abuse of APIs with large payloads or many requests
