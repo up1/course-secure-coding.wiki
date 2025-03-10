@@ -80,3 +80,8 @@
   * Business logic failures
   * Denial of service (DoS)
 
+* Solutions
+  * validation
+  * domain allowlisting
+  * logging/alerting for invalid sources
+
