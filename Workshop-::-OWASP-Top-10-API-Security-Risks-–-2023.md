@@ -17,7 +17,7 @@
   * Insecure Login with Hardcoded Check
 
 * Working with 
-  * Encrypt data
+  * bcrypt + JWT
   * Rate limiting
   * 2FA
   * Refresh token strategy
