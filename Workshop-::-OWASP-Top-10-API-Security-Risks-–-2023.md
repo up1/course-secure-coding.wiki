@@ -1,0 +1,36 @@
+# OWASP Top 10 API Security Risks – 2023
+* https://owasp.org/API-Security/editions/2023/en/0x11-t10/
+* Workshop
+  * NodeJS
+  * Docker
+
+## 1. Broken Object Level Authorization
+* Insecure access to objects by ID (e.g., /api/users/123)
+
+## 2. Broken Authentication
+* Flaws in login/token logic
+
+## 3. Broken Object Property Level Authorization
+* Users modify restricted properties (e.g., role: 'admin')
+
+## 4. Unrestricted Resource Consumption
+* Abuse of APIs with large payloads or many requests
+
+## 5. Broken Function Level Authorization
+* Accessing admin-only routes as a regular user
+
+## 6. Unrestricted Access to Sensitive Business Flows
+* Abuse of workflows like password resets or promotions
+
+## 7. Server Side Request Forgery (SSRF)
+* Backend fetches URLs based on user input
+
+## 8. Security Misconfiguration
+* Missing headers, verbose errors, misconfigured CORS
+
+## 9. Improper Inventory Management
+* Exposure of undocumented/dev/staging endpoints
+
+## 10. Unsafe Consumption of APIs
+* Trusting external APIs without validation
+
