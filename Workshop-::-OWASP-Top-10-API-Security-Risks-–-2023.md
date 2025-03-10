@@ -39,6 +39,8 @@
 
 ## 5. Broken Function Level Authorization
 * Accessing admin-only routes as a regular user
+* APIs expose sensitive admin routes, and the backend does not check user roles before allowing access
+* This leads to unauthorized users accessing restricted functionality (like deleting users, changing roles, etc.)
 
 ## 6. Unrestricted Access to Sensitive Business Flows
 * Abuse of workflows like password resets or promotions
