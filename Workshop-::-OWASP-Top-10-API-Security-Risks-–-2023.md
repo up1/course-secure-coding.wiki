@@ -85,3 +85,12 @@
   * domain allowlisting
   * logging/alerting for invalid sources
 
+Target endpoint
+```
+{
+  "username": "<script>alert('xss')</script>",
+  "role": "admin",
+  "isActive": true
+}
+```
+
