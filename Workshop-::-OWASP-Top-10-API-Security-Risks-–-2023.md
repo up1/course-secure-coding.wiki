@@ -32,6 +32,10 @@
 
 ## 4. Unrestricted Resource Consumption
 * Abuse of APIs with large payloads or many requests
+* When an API does not limit resource usage, attackers can
+  * Send large payloads
+  * Spam requests (DoS)
+  * Exploit pagination to dump all records
 
 ## 5. Broken Function Level Authorization
 * Accessing admin-only routes as a regular user
