@@ -56,6 +56,11 @@
 
 ## 8. Security Misconfiguration
 * Missing headers, verbose errors, misconfigured CORS
+* APIs expose sensitive data or behaviors due to insecure defaults, such as:
+  * Missing HTTP security headers
+  * Verbose error messages
+  * Misconfigured CORS
+  * Debug endpoints left open
 
 ## 9. Improper Inventory Management
 * Exposure of undocumented/dev/staging endpoints
