@@ -64,6 +64,10 @@
 
 ## 9. Improper Inventory Management
 * Exposure of undocumented/dev/staging endpoints
+* APIs are exposed without proper tracking or control. Examples:
+  * Undocumented dev/staging/test endpoints accessible in production
+  * Old/deprecated APIs still deployed
+  * Hidden APIs easily discoverable via brute force or tools
 
 ## 10. Unsafe Consumption of APIs
 * Trusting external APIs without validation
