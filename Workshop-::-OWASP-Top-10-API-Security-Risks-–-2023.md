@@ -8,11 +8,19 @@
 * Insecure access to objects by ID (e.g., /api/users/123)
 
 * Working with 
+  * Check token
   * RBAC (Role-Based Access Control)
   * JWT-based authentication
 
 ## 2. Broken Authentication
 * Flaws in login/token logic
+  * Insecure Login with Hardcoded Check
+
+* Working with 
+  * Encrypt data
+  * Rate limiting
+  * 2FA
+  * Refresh token strategy
 
 ## 3. Broken Object Property Level Authorization
 * Users modify restricted properties (e.g., role: 'admin')
