@@ -4,7 +4,7 @@
   * NodeJS
   * Docker
 
-## 1. Broken Object Level Authorization
+## 1. Broken Object Level Authorization (BOLA)
 * Insecure access to objects by ID (e.g., /api/users/123)
 
 ## 2. Broken Authentication
