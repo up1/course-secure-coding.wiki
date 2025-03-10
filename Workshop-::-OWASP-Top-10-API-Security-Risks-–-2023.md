@@ -49,6 +49,10 @@
 
 ## 7. Server Side Request Forgery (SSRF)
 * Backend fetches URLs based on user input
+* When APIs fetch remote URLs based on user input, attackers can abuse them to:
+  * Access internal services (e.g., http://localhost:8000)
+  * Read metadata (e.g., AWS EC2 instance metadata)
+  * Scan internal network
 
 ## 8. Security Misconfiguration
 * Missing headers, verbose errors, misconfigured CORS
