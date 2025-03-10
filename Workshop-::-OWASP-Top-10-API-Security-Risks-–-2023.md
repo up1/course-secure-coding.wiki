@@ -44,6 +44,8 @@
 
 ## 6. Unrestricted Access to Sensitive Business Flows
 * Abuse of workflows like password resets or promotions
+* APIs expose sensitive business logic (like coupon redemption, password reset, etc.) without any abuse protection
+  * no rate limiting, no CAPTCHA, no validation.
 
 ## 7. Server Side Request Forgery (SSRF)
 * Backend fetches URLs based on user input
