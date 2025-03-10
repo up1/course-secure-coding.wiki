@@ -7,6 +7,10 @@
 ## 1. Broken Object Level Authorization (BOLA)
 * Insecure access to objects by ID (e.g., /api/users/123)
 
+* Working with 
+  * RBAC (Role-Based Access Control)
+  * JWT-based authentication
+
 ## 2. Broken Authentication
 * Flaws in login/token logic
 
