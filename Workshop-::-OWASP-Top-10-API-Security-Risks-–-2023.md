@@ -71,4 +71,12 @@
 
 ## 10. Unsafe Consumption of APIs
 * Trusting external APIs without validation
+* An API consumes data from external sources without validating it. If the response is:
+  * Malicious
+  * Poorly structured
+  * Unexpected
+* It can lead to:
+  * Remote code execution (RCE)
+  * Business logic failures
+  * Denial of service (DoS)
 
