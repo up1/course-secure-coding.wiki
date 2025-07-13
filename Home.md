@@ -1,1 +1,9 @@
 Welcome to the course-secure-coding wiki!
+
+
+### References
+* https://github.com/tegar-wahyu/owasp-top-10-api-security
+* https://dev.to/sre_panchanan/broken-object-property-level-authorization-bk8
+* https://my.f5.com/manage/s/article/K000135841
+* https://www.akamai.com/glossary/what-is-bola#accordion-f459e98edc-item-2ea5dc490a
+* https://apisecurity.io/owasp-api-security-top-10/api1-broken-object-level-authorization/
