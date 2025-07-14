@@ -34,8 +34,11 @@ $cyclonedx-npm -o data.json
 * [CICD](https://docs.dependencytrack.org/usage/cicd/)
 
 ```
-$curl -X "PUT" "http://128.199.188.188:8080/api/v1/bom" \
-     -H 'Content-Type: application/json' \
-     -H 'X-Api-Key: your-api-key' \
-     -d @data.json
+curl -X "POST" "http://128.199.188.188:8081/api/v1/bom" \
+     -H 'Content-Type: multipart/form-data' \
+     -H "X-Api-Key: yout-api-key" \
+     -F "autoCreate=true" \
+     -F "projectName=demo01" \
+     -F "projectVersion=1.0" \
+     -F "bom=@data.json"
 ```
