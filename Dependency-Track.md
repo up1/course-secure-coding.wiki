@@ -17,3 +17,10 @@ Login to system
 ### Population data
 * CWE and SPDX license data
 * Initial mirroring of all supported vulnerability datasources (National Vulnerability Database, GitHub Advisories, etc)
+
+## Working with NodeJS and NPM packages
+* [Create CycloneDX Software Bill of Materials (SBOM) from Node.js NPM projects](https://github.com/CycloneDX/cyclonedx-node-npm)
+```
+$npm install --global @cyclonedx/cyclonedx-npm
+$cyclonedx-npm -o data.json
+```
