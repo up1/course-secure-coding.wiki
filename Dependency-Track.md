@@ -31,6 +31,11 @@ $cyclonedx-npm -o data.json
   * Administration => Access management => Teams
     * Team name = Administrators
       * Add API Keys
+* [CICD](https://docs.dependencytrack.org/usage/cicd/)
 
 ```
+$curl -X "PUT" "http://128.199.188.188:8080/api/v1/bom" \
+     -H 'Content-Type: application/json' \
+     -H 'X-Api-Key: your-api-key' \
+     -d @data.json
 ```
