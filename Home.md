@@ -18,3 +18,7 @@ Welcome to the course-secure-coding wiki!
 * https://docs.projectdiscovery.io/tools/nuclei/overview
 * https://www.zaproxy.org/
 * https://owasp.org/OFFAT/
+
+## Juice Shop
+* https://help.owasp-juice.shop/appendix/solutions.html
+* https://shahdmk99.medium.com/owasp-juice-shop-1-star-challenges-29a523ffa8b4
