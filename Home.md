@@ -12,3 +12,4 @@ Welcome to the course-secure-coding wiki!
 ### Topics
 * [Information leakage via HTTP headers](https://cqr.company/web-vulnerabilities/information-leakage-via-http-headers/)
 * [HTTP header hacks: basic and advanced exploit techniques explored](https://www.yeswehack.com/learn-bug-bounty/http-header-exploitation)
+* [Cross-Origin Resource Sharing (CORS)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS)
