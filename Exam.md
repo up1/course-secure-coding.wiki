@@ -58,3 +58,9 @@
 * B. Using open-source libraries without review
 * **C. Following coding standards and secure design principles**
 * D. Avoiding software updates to maintain stability
+
+## 11. An attacker intercepts communication and reads sensitive data. In STRIDE, this is ?
+* A. Spoofing
+* B. Tampering
+* **C. Information Disclosure**
+* D. Denial of Service
