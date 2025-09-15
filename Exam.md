@@ -76,3 +76,21 @@
 * B. Repudiation modifies data; Spoofing deletes data
 * C. Repudiation targets servers; Spoofing targets clients
 * D. Repudiation is about DoS; Spoofing is about SQL Injection
+
+## 14. What is the most effective way to ensure security requirements are integrated into the software development life cycle (SDLC) ?
+* A. Perform penetration testing only at the end of development
+* **B. Integrate security requirements into design, coding, and testing phases (shift-left security)**
+* C. Outsource all development to third parties
+* D. Rely only on automated static code analysis tools
+
+## 15. A microservices-based application is vulnerable to Broken Object Level Authorization (BOLA). Which strategy is most effective for mitigation ?
+* A. Relying on client-side validation of requests
+* **B. Enforcing authorization checks on every object reference at the API level**
+* C. Using input sanitization only
+* D. Deploying a Web Application Firewall (WAF) without code changes
+
+## 16. Which OWASP Top 10 risk is most relevant when an API leaks sensitive data due to overly verbose error messages ?
+* A. Security Misconfiguration
+* B. Cryptographic Failures
+* **C. Information Disclosure (A03:2021 Sensitive Data Exposure)**
+* D. Insecure Design
