@@ -64,3 +64,9 @@
 * B. Tampering
 * **C. Information Disclosure**
 * D. Denial of Service
+
+## 12. Which of the following is an example of Broken Access Control in OWASP Top 10 ?
+* **A. User accessing admin panel without authorization**
+* B. SQL Injection in login form
+* C. Cross-Site Scripting on profile page
+* D. Weak hashing algorithm for passwords
