@@ -106,3 +106,11 @@
 * B. Cryptographic Failures
 * C. Security Misconfiguration
 * D. Injection
+
+## 19. A vulnerable web application allows an attacker to force the backend to fetch malicious external resources via crafted URLs. This is an example of ?
+* A. Broken Access Control
+* **B. Server-Side Request Forgery (SSRF)**
+* C. Cryptographic Failures
+* D. Security Misconfiguration
+
+## 20. 
