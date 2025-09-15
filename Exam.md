@@ -52,3 +52,9 @@
 * B. Using parameterized queries
 * C. Enabling HTTPS with strong TLS
 * D. Implementing input sanitization
+
+## 10. Under ISO 27001 A.14, secure development policy requires ?
+* A. Disabling error logs in production
+* B. Using open-source libraries without review
+* **C. Following coding standards and secure design principles**
+* D. Avoiding software updates to maintain stability
