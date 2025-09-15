@@ -113,4 +113,8 @@
 * C. Cryptographic Failures
 * D. Security Misconfiguration
 
-## 20. 
+## 20. To avoid XSS attacks (part of Injection category), which secure coding practice should be followed ?
+* A. Store all scripts in external files only
+* **B. Use output encoding and proper input validation**
+* C. Disable browser caching
+* D. Restrict user password length
