@@ -94,3 +94,15 @@
 * B. Cryptographic Failures
 * **C. Information Disclosure (A03:2021 Sensitive Data Exposure)**
 * D. Insecure Design
+
+## 17. Which mitigation best reduces the risk of mass assignment vulnerabilities in APIs (where attackers bind unexpected parameters to objects) ?
+* A. Disable API documentation
+* **B. Implement strict whitelisting of accepted input fields**
+* C. Use only GET methods
+* D. Encrypt all incoming API requests
+
+## 18. A web app fails to properly validate user input before processing, resulting in possible business logic flaws. Which OWASP category applies ?
+* **A. Insecure Design**
+* B. Cryptographic Failures
+* C. Security Misconfiguration
+* D. Injection
