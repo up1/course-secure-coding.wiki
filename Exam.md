@@ -70,3 +70,9 @@
 * B. SQL Injection in login form
 * C. Cross-Site Scripting on profile page
 * D. Weak hashing algorithm for passwords
+
+## 13. What is the key difference between STRIDE “Repudiation” and “Spoofing” ?
+* **A. Repudiation denies an action; Spoofing pretends to be someone else**
+* B. Repudiation modifies data; Spoofing deletes data
+* C. Repudiation targets servers; Spoofing targets clients
+* D. Repudiation is about DoS; Spoofing is about SQL Injection
