@@ -34,3 +34,9 @@
 * B. To meet compliance requirements
 * **C. To identify and fix vulnerabilities early**
 * D. To increase coding speed
+
+## 7. Which of the following is a secure coding best practice ?
+* A. Hardcoding passwords
+* **B. Input validation and sanitization**
+* C. Disabling security logs
+* D. Ignoring API error handling
