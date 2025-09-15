@@ -5,8 +5,32 @@
 * C. Improve system performance only
 * D. Minimize development time
 
-## 2. In STRIDE, what does the "S" stand for?
+## 2. In STRIDE, what does the "S" stand for ?
 * **A. Spoofing**
 * B. Spamming
 * C. Security
 * D. Stealth
+
+## 3. Which of the following is NOT part of STRIDE ?
+* A. Denial of Service
+* B. Information Disclosure
+* C. Repudiation
+* D. **Penetration Testing**
+
+## 4. Which vulnerability is at the top of the OWASP Top 10 list ?
+* A. **Broken Access Control**
+* B. SQL Injection
+* C. Security Misconfiguration
+* D. Cross-Site Scripting (XSS)
+
+## 5. SQL Injection primarily affects which part of a system ?
+* **A. Database queries**
+* B. Operating system kernel
+* C. File storage system
+* D. Application UI design
+
+## 6. In ISO 27001 A.14, why is security testing important before system deployment ?
+* A. To reduce user training needs
+* B. To meet compliance requirements
+* **C. To identify and fix vulnerabilities early**
+* D. To increase coding speed
