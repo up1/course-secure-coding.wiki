@@ -40,3 +40,15 @@
 * **B. Input validation and sanitization**
 * C. Disabling security logs
 * D. Ignoring API error handling
+
+## 8. In STRIDE, which threat type corresponds to unauthorized modification of data ?
+* A. Spoofing
+* **B. Tampering**
+* C. Information Disclosure
+* D. Repudiation
+
+## 9. OWASP Top 10 includes “Security Misconfiguration.” Which example best illustrates it ?
+* **A. Leaving default admin credentials enabled**
+* B. Using parameterized queries
+* C. Enabling HTTPS with strong TLS
+* D. Implementing input sanitization
