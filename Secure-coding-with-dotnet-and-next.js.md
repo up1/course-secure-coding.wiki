@@ -93,5 +93,18 @@ Leaking detailed exception messages (ex.Message) gives attackers valuable insigh
 such as database schemas, library versions, or file paths.
 ```
 
+### 1.3 How this Violates ISO 27001: A.14 ?
+
+A.14.2.1 (Secure development policy)
+```
+This code was clearly written without a policy that mandates input validation, authorization checks, or proper error handling.
+```
+
+A.14.2.5 (Secure system engineering principles)
+```
+The code violates the core principle of "never trust user input." 
+It fails to validate data, enforce access control, or calculate critical business values (like the total price) on the server.
+```
+
 
 
