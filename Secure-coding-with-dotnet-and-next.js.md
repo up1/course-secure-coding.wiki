@@ -106,5 +106,11 @@ The code violates the core principle of "never trust user input."
 It fails to validate data, enforce access control, or calculate critical business values (like the total price) on the server.
 ```
 
+## 2. Secure code with .NET C#
+* Use authentication and authorization
+  * Working with [JWT token](https://www.jwt.io/)
+* Proper data transfer objects (DTOs)
+* Server-side logic 
+
 
 
