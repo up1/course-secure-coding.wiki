@@ -80,5 +80,18 @@ A malicious user could craft a JSON payload to set properties they shouldn't con
 }
 ```
 
+API5:2023 - Broken Function Level Authorization
+```
+While not explicit here, 
+if we added an admin endpoint like GET /api/insecure/orders/all without an authorization check, 
+it would be a classic BFLA flaw. Any user could access a function reserved for administrators.
+```
+
+API8:2023 - Security Misconfiguration
+```
+Leaking detailed exception messages (ex.Message) gives attackers valuable insight into your application's internals, 
+such as database schemas, library versions, or file paths.
+```
+
 
 
