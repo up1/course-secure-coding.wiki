@@ -51,3 +51,34 @@ public class InsecureCheckoutController : ControllerBase
     }
 }
 ```
+
+### 1.2 Problems from OWASP API Top 10
+
+API1:2023 - Broken Object Level Authorization (BOLA)
+``` The GetOrder(int id) endpoint allows any user to retrieve any order just by knowing its ID. 
+There's no check to see if the person requesting the order is the one who owns it. 
+An attacker could iterate through IDs (/api/insecure/orders/1, /api/insecure/orders/2, etc.) to steal everyone's order history.
+```
+
+API2:2023 - Broken Authentication
+```
+The endpoints are completely public. 
+Anyone can create or view orders without proving their identity.
+```
+
+API3:2023 - Broken Object Property Level Authorization (BOPLA) / Mass Assignment
+```
+The CreateOrder endpoint accepts the entire Order object. 
+A malicious user could craft a JSON payload to set properties they shouldn't control.
+
+{
+  "userId": 1,
+  "orderItems": [{"productId": 1, "quantity": 1, "pricePerItem": 100}],
+  "totalAmount": 0.01,  // They set their own price!
+  "status": "Shipped", // They mark it as shipped immediately!
+  "createdAt": "2099-01-01T00:00:00Z" // They manipulate the date!
+}
+```
+
+
+
