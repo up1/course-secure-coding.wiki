@@ -112,5 +112,12 @@ It fails to validate data, enforce access control, or calculate critical busines
 * Proper data transfer objects (DTOs)
 * Server-side logic 
 
+### 2.1 Security Improvements
+* Authentication ([Authorize]): All endpoints are now protected
+* Authorization (BOLA Fixed): In GetOrder, we now explicitly check if the UserId from the JWT token matches the UserId on the order record. An attacker can no longer access orders that don't belong to them
+* No Mass Assignment (BOPLA Fixed): The CreateOrder endpoint now uses a CreateOrderRequest DTO
+* Secure Error Handling: Although not shown in a try-catch
+* Principle of Least Privilege: The DTO approach ensures the client only provides the absolute minimum data required to perform the action.
+
 
 
