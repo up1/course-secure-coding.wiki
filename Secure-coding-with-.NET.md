@@ -1,4 +1,4 @@
-# Secure coding with .NET 8 C# and Next.js
+# Secure coding with .NET 8 C# 
 * [Reference project](https://github.com/up1/course-secure-coding/tree/main/workshop/demo-secure-code)
 
 ## 1. Insecure code with .NET 8 C#
@@ -118,6 +118,11 @@ It fails to validate data, enforce access control, or calculate critical busines
 * No Mass Assignment (BOPLA Fixed): The CreateOrder endpoint now uses a CreateOrderRequest DTO
 * Secure Error Handling: Although not shown in a try-catch
 * Principle of Least Privilege: The DTO approach ensures the client only provides the absolute minimum data required to perform the action.
+
+### 2.2 Use proper validation
+* [OWASP Input Validation Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html)
+* [C3: Validate all Input & Handle Exceptions](https://top10proactive.owasp.org/archive/2024/the-top-10/c3-validate-input-and-handle-exceptions/)
+* [Fluentvalidation](https://docs.fluentvalidation.net/en/latest/start.html)
 
 
 
