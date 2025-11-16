@@ -28,3 +28,14 @@ API10: Unsafe Consumption of APIs | Treat all external services as untrusted. | 
 * Authentication & BFLA (API2 & API5): Basic Spring Security setup with roles
 * BOLA (API1): Authorization check (if (!product.getOwnerId().equals(currentUserId))) before performing an action on a specific resource
 * DTOs (API3): Separation of the internal Product entity from the external ProductCreateDTO and ProductResponseDTO
+
+## API Testing
+
+Goal | Method/Endpoint | User | Expected Result | OWASP Principle Tested
+-- | -- | -- | -- | --
+API2: Broken Auth | GET /api/v1/products | Unauthenticated (No Auth header) | 401 Unauthorized | Authentication Failure
+API5: BFLA | DELETE /api/v1/products/p001 | user1 (ROLE_USER) | 403 Forbidden | Function Level Auth (USER cannot DELETE)
+API1: BOLA Success | PUT /api/v1/products/p003 | user1 (Owner) | 200 OK | Object Level Auth (Owner can UPDATE)
+API1: BOLA Failure | PUT /api/v1/products/p002 | user1 (Not Owner) | 403 Forbidden | Broken Object Level Auth (Cannot touch admin's resource)
+API3/8: DTO/Injection | POST /api/v1/products | user1 | 400 Bad Request | Input Validation Failure (@Size, @NotBlank)
+
