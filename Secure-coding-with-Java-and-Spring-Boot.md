@@ -28,6 +28,7 @@ API10: Unsafe Consumption of APIs | Treat all external services as untrusted. | 
 * Authentication & BFLA (API2 & API5): Basic Spring Security setup with roles
 * BOLA (API1): Authorization check (if (!product.getOwnerId().equals(currentUserId))) before performing an action on a specific resource
 * DTOs (API3): Separation of the internal Product entity from the external ProductCreateDTO and ProductResponseDTO
+* API4: Unrestricted Resource Consumption (Rate Limiting)
 
 ## API Testing
 
