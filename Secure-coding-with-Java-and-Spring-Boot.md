@@ -22,7 +22,7 @@ API6: Unrestricted Access to Sensitive Business Flows | Implement advanced contr
 API7: Server Side Request Forgery (SSRF) | Validate all user-supplied URLs and destinations. | If your API processes external URLs, strictly validate the protocol (only http/https), enforce allow-lists for domains/IPs, and block reserved IPs (127.0.0.1, private networks).
 API8: Injection | Use Parameterized Queries/Prepared Statements and input validation. | Spring Data JPA handles SQL injection. Always use @Valid and JSR-303 annotations (@NotNull, @Size, etc.) on DTOs to validate and sanitize all user input.
 API9: Improper Inventory Management | Versioning and Deprecation Strategy. | Use proper API versioning (/v1/products). Clearly deprecate and remove older, insecure versions.
-API10: Unsafe Consumption of APIs | Treat all external services as untrusted. | Implement timeouts and retry logic for third-party calls. Apply rigorous input validation on data received from external services before processing.
+API10: Unsafe Consumption of APIs | Treat all external services as untrusted. | Use a dedicated service (ExternalApiService) with: 1. Timeouts (HttpClient connection/request), 2. Circuit Breaker (to block traffic after successive failures), and 3. Strict Output Validation (Deserialization to a strong-typed DTO to prevent schema or type manipulation).
 
 ## Demo
 * Authentication & BFLA (API2 & API5): Basic Spring Security setup with roles
