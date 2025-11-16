@@ -23,4 +23,7 @@ API8: Injection | Use Parameterized Queries/Prepared Statements and input valida
 API9: Improper Inventory Management | Versioning and Deprecation Strategy. | Use proper API versioning (/v1/products). Clearly deprecate and remove older, insecure versions.
 API10: Unsafe Consumption of APIs | Treat all external services as untrusted. | Implement timeouts and retry logic for third-party calls. Apply rigorous input validation on data received from external services before processing.
 
-
+## Demo
+* Authentication & BFLA (API2 & API5): Basic Spring Security setup with roles
+* BOLA (API1): Authorization check (if (!product.getOwnerId().equals(currentUserId))) before performing an action on a specific resource
+* DTOs (API3): Separation of the internal Product entity from the external ProductCreateDTO and ProductResponseDTO
