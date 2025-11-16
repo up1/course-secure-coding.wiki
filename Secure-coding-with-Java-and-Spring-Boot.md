@@ -29,6 +29,8 @@ API10: Unsafe Consumption of APIs | Treat all external services as untrusted. | 
 * BOLA (API1): Authorization check (if (!product.getOwnerId().equals(currentUserId))) before performing an action on a specific resource
 * DTOs (API3): Separation of the internal Product entity from the external ProductCreateDTO and ProductResponseDTO
 * API4: Unrestricted Resource Consumption (Rate Limiting)
+  * [Bucket4j](https://github.com/bucket4j/bucket4j)
+    * Java rate-limiting library based on token-bucket algorithm
 
 ## API Testing
 
