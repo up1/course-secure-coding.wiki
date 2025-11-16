@@ -45,5 +45,5 @@ API5: BFLA | DELETE /api/v1/products/p001 | user1 (ROLE_USER) | 403 Forbidden | 
 API1: BOLA Success | PUT /api/v1/products/p003 | user1 (Owner) | 200 OK | Object Level Auth (Owner can UPDATE)
 API1: BOLA Failure | PUT /api/v1/products/p002 | user1 (Not Owner) | 403 Forbidden | Broken Object Level Auth (Cannot touch admin's resource)
 API3/8: DTO/Injection | POST /api/v1/products | user1 | 400 Bad Request | Input Validation Failure (@Size, @NotBlank)
-API4: Server Side Request Forgery (SSRF)  | POST /api/v1/fetch-external | - | - | -
+API4: Server Side Request Forgery (SSRF)  | GET /api/v1/fetch-external | - | - | -
 
