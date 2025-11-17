@@ -1,5 +1,8 @@
 Welcome to the course-secure-coding wiki!
 
+### Workshop
+* [Java and Spring Boot](https://github.com/up1/demo-java-secure)
+
 
 ### References
 * https://github.com/tegar-wahyu/owasp-top-10-api-security
